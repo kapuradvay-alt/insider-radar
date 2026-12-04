@@ -44,3 +44,4 @@
 2026-11-30	filings=547	unreadable=0	skipped=0	purchase_rows=269
 2026-12-01	filings=481	unreadable=0	skipped=0	purchase_rows=137
 2026-12-02	filings=861	unreadable=0	skipped=0	purchase_rows=224
+2026-12-03	filings=1169	unreadable=0	skipped=0	purchase_rows=132
