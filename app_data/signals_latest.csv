@@ -1,22 +1,23 @@
 ticker,company,signal_date,insiders,trade_dates,price_spread,total_value,edgar_link
+AGIG,"ABUNDIA GLOBAL IMPACT GROUP, INC.",2026-12-21,3,2,1.109,38386,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001156041&type=4&dateb=&owner=include&count=40
+CMCT,Creative Media & Community Trust Corp,2026-12-18,3,1,1.0,49137,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908311&type=4&dateb=&owner=include&count=40
 ELUT,ELUTIA INC.,2026-12-18,3,1,1.049,409910,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708527&type=4&dateb=&owner=include&count=40
 CLNE,Clean Energy Fuels Corp.,2026-12-18,3,1,1.027,85526,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368265&type=4&dateb=&owner=include&count=40
-CMCT,Creative Media & Community Trust Corp,2026-12-18,3,1,1.0,49137,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908311&type=4&dateb=&owner=include&count=40
 EML,EASTERN CO,2026-12-17,4,1,1.0,119604,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031107&type=4&dateb=&owner=include&count=40
-EQBK,EQUITY BANCSHARES INC,2026-12-17,3,3,1.063,291998,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001227500&type=4&dateb=&owner=include&count=40
 CMCL,Caledonia Mining Corp Plc,2026-12-17,3,3,1.096,385289,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766011&type=4&dateb=&owner=include&count=40
-FISI,FINANCIAL INSTITUTIONS INC,2026-12-16,4,3,1.111,160424,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862831&type=4&dateb=&owner=include&count=40
+EQBK,EQUITY BANCSHARES INC,2026-12-17,3,3,1.063,291998,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001227500&type=4&dateb=&owner=include&count=40
 REI,"RING ENERGY, INC.",2026-12-16,3,4,1.106,298118,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001384195&type=4&dateb=&owner=include&count=40
+FISI,FINANCIAL INSTITUTIONS INC,2026-12-16,4,3,1.111,160424,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862831&type=4&dateb=&owner=include&count=40
 NKLR,Terra Innovatum Global N.V.,2026-12-16,3,3,1.175,2276547,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002067627&type=4&dateb=&owner=include&count=40
 NBBK,"NB Bancorp, Inc.",2026-12-16,3,5,1.057,153186,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001979330&type=4&dateb=&owner=include&count=40
 USCB,"USCB FINANCIAL HOLDINGS, INC.",2026-12-16,3,3,1.098,86400,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001901637&type=4&dateb=&owner=include&count=40
+CAPL,CrossAmerica Partners LP,2026-12-15,3,2,1.031,382723,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001538849&type=4&dateb=&owner=include&count=40
 LFMD,"LifeMD, Inc.",2026-12-15,4,1,1.057,187070,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000948320&type=4&dateb=&owner=include&count=40
-CVGI,"Commercial Vehicle Group, Inc.",2026-12-15,5,2,1.008,345400,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001290900&type=4&dateb=&owner=include&count=40
+BLBD,Blue Bird Corp,2026-12-15,3,3,1.119,136388,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001589526&type=4&dateb=&owner=include&count=40
 FLNT,"Fluent, Inc.",2026-12-15,3,3,1.094,102763,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001460329&type=4&dateb=&owner=include&count=40
 FLG,"FLAGSTAR BANK, NATIONAL ASSOCIATION",2026-12-15,6,3,1.006,300491610,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910073&type=4&dateb=&owner=include&count=40
 TRIN,Trinity Capital Inc.,2026-12-15,3,3,1.039,140284,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001786108&type=4&dateb=&owner=include&count=40
-CAPL,CrossAmerica Partners LP,2026-12-15,3,2,1.031,382723,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001538849&type=4&dateb=&owner=include&count=40
-BLBD,Blue Bird Corp,2026-12-15,3,3,1.119,136388,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001589526&type=4&dateb=&owner=include&count=40
+CVGI,"Commercial Vehicle Group, Inc.",2026-12-15,5,2,1.008,345400,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001290900&type=4&dateb=&owner=include&count=40
 OSTX,OS Therapies Inc,2026-12-11,3,2,1.06,113900,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795091&type=4&dateb=&owner=include&count=40
 UEC,URANIUM ENERGY CORP,2026-12-11,3,1,1.04,252255,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001334933&type=4&dateb=&owner=include&count=40
 FRST,Primis Financial Corp.,2026-12-11,3,4,1.08,80104,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001325670&type=4&dateb=&owner=include&count=40
@@ -25,27 +26,27 @@ CLF,CLEVELAND-CLIFFS INC.,2026-12-10,3,1,1.014,2316501,https://www.sec.gov/cgi-b
 CTRN,Citi Trends Inc,2026-12-09,3,2,1.048,259139,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318484&type=4&dateb=&owner=include&count=40
 XRN,Chiron Real Estate Inc.,2026-12-04,3,3,1.06,1434522,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533615&type=4&dateb=&owner=include&count=40
 ECVT,Ecovyst Inc.,2026-12-04,3,2,1.064,400970,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708035&type=4&dateb=&owner=include&count=40
-BNGO,"Bionano Genomics, Inc.",2026-12-03,3,1,1.0,149998,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001411690&type=4&dateb=&owner=include&count=40
 GPRE,Green Plains Inc.,2026-12-03,6,1,1.018,452613,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001309402&type=4&dateb=&owner=include&count=40
-IESC,"IES Holdings, Inc.",2026-12-02,3,2,1.191,1179625,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048268&type=4&dateb=&owner=include&count=40
+BNGO,"Bionano Genomics, Inc.",2026-12-03,3,1,1.0,149998,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001411690&type=4&dateb=&owner=include&count=40
 VTVT,vTv Therapeutics Inc.,2026-12-02,6,3,1.277,1760642,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001641489&type=4&dateb=&owner=include&count=40
 LAB,"TREELINE BIOSCIENCES, INC.",2026-12-02,8,3,1.094,10623220,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001162194&type=4&dateb=&owner=include&count=40
+IESC,"IES Holdings, Inc.",2026-12-02,3,2,1.191,1179625,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048268&type=4&dateb=&owner=include&count=40
 NRGV,"Energy Vault Holdings, Inc.",2026-12-01,3,4,1.321,139814,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828536&type=4&dateb=&owner=include&count=40
 SRTA,"Strata Critical Medical, Inc.",2026-12-01,3,2,1.018,148547,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001779128&type=4&dateb=&owner=include&count=40
 BHR,Braemar Hotels & Resorts Inc.,2026-12-01,3,2,1.04,162902,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001574085&type=4&dateb=&owner=include&count=40
+MNR,MACH NATURAL RESOURCES LP,2026-11-30,3,3,1.052,2181749,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980088&type=4&dateb=&owner=include&count=40
 KYMR,"Kymera Therapeutics, Inc.",2026-11-30,8,1,1.0,4999999785,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001815442&type=4&dateb=&owner=include&count=40
 DRIO,DarioHealth Corp.,2026-11-30,4,5,1.328,115165,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533998&type=4&dateb=&owner=include&count=40
 PRFX,PRF Technologies Ltd.,2026-11-30,3,3,1.486,103879,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801834&type=4&dateb=&owner=include&count=40
-MNR,MACH NATURAL RESOURCES LP,2026-11-30,3,3,1.052,2181749,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980088&type=4&dateb=&owner=include&count=40
-PRE,Prenetics Global Ltd,2026-11-25,3,3,1.263,1264440,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001876431&type=4&dateb=&owner=include&count=40
 GLXY,Galaxy Digital Inc.,2026-11-25,3,5,1.247,6393665,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001859392&type=4&dateb=&owner=include&count=40
-XGPU,"Reliance Global Group, Inc.",2026-11-24,3,1,1.0,514553,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001812727&type=4&dateb=&owner=include&count=40
-COHR,COHERENT CORP.,2026-11-24,3,3,1.213,16438969,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820318&type=4&dateb=&owner=include&count=40
+PRE,Prenetics Global Ltd,2026-11-25,3,3,1.263,1264440,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001876431&type=4&dateb=&owner=include&count=40
 SNDA,"SONIDA SENIOR LIVING, INC.",2026-11-24,3,3,1.046,15148650,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043000&type=4&dateb=&owner=include&count=40
+COHR,COHERENT CORP.,2026-11-24,3,3,1.213,16438969,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820318&type=4&dateb=&owner=include&count=40
+XGPU,"Reliance Global Group, Inc.",2026-11-24,3,1,1.0,514553,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001812727&type=4&dateb=&owner=include&count=40
 CCAP,"Crescent Capital BDC, Inc.",2026-11-23,4,4,1.027,183235,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001633336&type=4&dateb=&owner=include&count=40
 ENOV,Enovis CORP,2026-11-23,3,7,1.079,298035,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001420800&type=4&dateb=&owner=include&count=40
-PCT,"PureCycle Technologies, Inc.",2026-11-23,3,3,1.062,558846,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830033&type=4&dateb=&owner=include&count=40
 ETN,Eaton Corp plc,2026-11-23,3,2,1.073,316223,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=4&dateb=&owner=include&count=40
+PCT,"PureCycle Technologies, Inc.",2026-11-23,3,3,1.062,558846,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830033&type=4&dateb=&owner=include&count=40
 TROX,Tronox Holdings plc,2026-11-23,3,3,1.773,140114,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001530804&type=4&dateb=&owner=include&count=40
 GNL,"Global Net Lease, Inc.",2026-11-23,7,2,1.008,636281,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001526113&type=4&dateb=&owner=include&count=40
 BULL,Webull Corp,2026-11-23,3,1,1.025,156637,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866364&type=4&dateb=&owner=include&count=40
@@ -90,54 +91,54 @@ AOMR,"Angel Oak Mortgage REIT, Inc.",2026-11-16,4,2,1.081,166996,https://www.sec
 FPS,"Forgent Power Solutions, Inc.",2026-11-16,4,1,1.052,1078335,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080126&type=4&dateb=&owner=include&count=40
 NSLR,Neostellar Capital Corp.,2026-11-16,3,5,1.059,1139700,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001509470&type=4&dateb=&owner=include&count=40
 HAWK,"HawkEye 360, Inc.",2026-11-16,3,1,1.036,49584,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001750704&type=4&dateb=&owner=include&count=40
-ALT,"Altimmune, Inc.",2026-11-13,3,1,1.01,82244,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326190&type=4&dateb=&owner=include&count=40
-HPP,"Hudson Pacific Properties, Inc.",2026-11-13,3,4,1.088,905762,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001482512&type=4&dateb=&owner=include&count=40
 BW,"Babcock & Wilcox Enterprises, Inc.",2026-11-13,3,3,1.211,110142,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001630805&type=4&dateb=&owner=include&count=40
-CSQR,"Csquare, Inc.",2026-11-13,3,1,1.056,454429,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002105398&type=4&dateb=&owner=include&count=40
 KGS,"Kodiak Gas Services, Inc.",2026-11-13,3,2,1.031,544115,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001767042&type=4&dateb=&owner=include&count=40
 FF,FutureFuel Corp.,2026-11-13,4,1,1.004,307781,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001337298&type=4&dateb=&owner=include&count=40
-GSM,Ferroglobe PLC,2026-11-12,5,1,1.055,262563,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639877&type=4&dateb=&owner=include&count=40
-DOX,AMDOCS LTD,2026-11-12,4,2,1.027,327287,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001062579&type=4&dateb=&owner=include&count=40
-LRMR,"Larimar Therapeutics, Inc.",2026-11-12,6,2,1.049,372294,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001374690&type=4&dateb=&owner=include&count=40
+HPP,"Hudson Pacific Properties, Inc.",2026-11-13,3,4,1.088,905762,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001482512&type=4&dateb=&owner=include&count=40
+ALT,"Altimmune, Inc.",2026-11-13,3,1,1.01,82244,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326190&type=4&dateb=&owner=include&count=40
+CSQR,"Csquare, Inc.",2026-11-13,3,1,1.056,454429,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002105398&type=4&dateb=&owner=include&count=40
 RM,Regional Management Corp.,2026-11-12,7,1,1.0,2513754,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001519401&type=4&dateb=&owner=include&count=40
+LRMR,"Larimar Therapeutics, Inc.",2026-11-12,6,2,1.049,372294,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001374690&type=4&dateb=&owner=include&count=40
+GSM,Ferroglobe PLC,2026-11-12,5,1,1.055,262563,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639877&type=4&dateb=&owner=include&count=40
 MP,MP Materials Corp. / DE,2026-11-12,3,2,1.045,3353606,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801368&type=4&dateb=&owner=include&count=40
 PHIO,Phio Pharmaceuticals Corp.,2026-11-12,3,3,1.024,45755,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533040&type=4&dateb=&owner=include&count=40
+DOX,AMDOCS LTD,2026-11-12,4,2,1.027,327287,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001062579&type=4&dateb=&owner=include&count=40
 FUN,Six Flags Entertainment Corporation/NEW,2026-11-10,3,3,1.165,15066320,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001999001&type=4&dateb=&owner=include&count=40
 DTI,Drilling Tools International Corp,2026-11-10,3,1,1.025,254917,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001884516&type=4&dateb=&owner=include&count=40
 OBIO,"Orchestra BioMed Holdings, Inc.",2026-11-09,3,1,1.0,225000,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001814114&type=4&dateb=&owner=include&count=40
 FLOC,Flowco Holdings Inc.,2026-11-09,3,2,1.033,1104343,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002035149&type=4&dateb=&owner=include&count=40
 TTMI,TTM TECHNOLOGIES INC,2026-11-09,3,2,1.464,2283952,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001116942&type=4&dateb=&owner=include&count=40
-LKQ,LKQ CORP,2026-11-06,3,3,1.119,792615,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001065696&type=4&dateb=&owner=include&count=40
 MDGL,"MADRIGAL PHARMACEUTICALS, INC.",2026-11-06,6,2,1.081,210138193,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=4&dateb=&owner=include&count=40
 MTDR,Matador Resources Co,2026-11-06,4,1,1.035,223705,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520006&type=4&dateb=&owner=include&count=40
+LKQ,LKQ CORP,2026-11-06,3,3,1.119,792615,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001065696&type=4&dateb=&owner=include&count=40
 LBRT,Liberty Energy Inc.,2026-11-05,3,2,1.027,645635,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001694028&type=4&dateb=&owner=include&count=40
 UPBD,"UPBOUND GROUP, INC.",2026-11-04,6,3,1.352,1290672,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000933036&type=4&dateb=&owner=include&count=40
-AN,"AUTONATION, INC.",2026-11-04,3,2,1.028,1431864,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000350698&type=4&dateb=&owner=include&count=40
 ASPE,"Aspen Neuroscience, Inc.",2026-11-04,3,1,1.0,45000000,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002124080&type=4&dateb=&owner=include&count=40
-TRTX,"TPG RE Finance Trust, Inc.",2026-11-03,3,1,1.014,298699,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001630472&type=4&dateb=&owner=include&count=40
+AN,"AUTONATION, INC.",2026-11-04,3,2,1.028,1431864,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000350698&type=4&dateb=&owner=include&count=40
+SYNX,Silynxcom Ltd.,2026-11-03,3,3,1.244,118016,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976443&type=4&dateb=&owner=include&count=40
 STRZ,STARZ ENTERTAINMENT CORP /CN/,2026-11-03,3,1,1.032,176706,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000929351&type=4&dateb=&owner=include&count=40
 OCFC,OCEANFIRST FINANCIAL CORP,2026-11-03,3,2,1.036,277785,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001004702&type=4&dateb=&owner=include&count=40
-BBTX,"Bambusa Therapeutics, Inc.",2026-11-03,6,2,1.124,239199786,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002044950&type=4&dateb=&owner=include&count=40
 FFIN,FIRST FINANCIAL BANKSHARES INC,2026-11-03,3,3,1.021,148938,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036029&type=4&dateb=&owner=include&count=40
-SYNX,Silynxcom Ltd.,2026-11-03,3,3,1.244,118016,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976443&type=4&dateb=&owner=include&count=40
+TRTX,"TPG RE Finance Trust, Inc.",2026-11-03,3,1,1.014,298699,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001630472&type=4&dateb=&owner=include&count=40
+BBTX,"Bambusa Therapeutics, Inc.",2026-11-03,6,2,1.124,239199786,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002044950&type=4&dateb=&owner=include&count=40
 PLBY,"Playboy, Inc.",2026-11-03,4,1,1.0,20000001,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001803914&type=4&dateb=&owner=include&count=40
 BBT,Beacon Financial Corp,2026-10-28,4,3,1.018,166955,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001108134&type=4&dateb=&owner=include&count=40
 NPB,NORTHPOINTE BANCSHARES INC,2026-10-27,3,2,1.007,1771951,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001336706&type=4&dateb=&owner=include&count=40
 STC,STEWART INFORMATION SERVICES CORP,2026-10-26,3,1,1.025,283710,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000094344&type=4&dateb=&owner=include&count=40
-RENT,"Rent the Runway, Inc.",2026-10-23,14,1,1.0,31456223,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468327&type=4&dateb=&owner=include&count=40
 CHCO,CITY HOLDING CO,2026-10-23,4,1,1.0,68222,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000726854&type=4&dateb=&owner=include&count=40
 LCU,Lion Copper Corp.,2026-10-23,3,3,1.058,62397,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001339688&type=4&dateb=&owner=include&count=40
+RENT,"Rent the Runway, Inc.",2026-10-23,14,1,1.0,31456223,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468327&type=4&dateb=&owner=include&count=40
 RAPP,"Rapport Therapeutics, Inc.",2026-10-22,5,2,1.045,1566347,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002012593&type=4&dateb=&owner=include&count=40
 DX,DYNEX CAPITAL INC,2026-10-21,3,1,1.025,216870,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000826675&type=4&dateb=&owner=include&count=40
 IMSR,Terrestrial Energy Inc. /DE/,2026-10-15,3,3,1.111,112279,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002019804&type=4&dateb=&owner=include&count=40
 WVVI,WILLAMETTE VALLEY VINEYARDS INC,2026-10-13,3,4,1.228,50769,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000838875&type=4&dateb=&owner=include&count=40
 AGMB,AgomAb Therapeutics NV,2026-10-07,3,2,1.026,266670,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002020932&type=4&dateb=&owner=include&count=40
 CINT,CI&T Inc,2026-10-02,3,6,1.078,50385,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001868995&type=4&dateb=&owner=include&count=40
-SPG,SIMON PROPERTY GROUP INC.,2026-10-01,9,1,1.0,448347,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001063761&type=4&dateb=&owner=include&count=40
 PRHI,"Presurance Holdings, Inc.",2026-10-01,5,1,1.059,248878,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001502292&type=4&dateb=&owner=include&count=40
+SPG,SIMON PROPERTY GROUP INC.,2026-10-01,9,1,1.0,448347,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001063761&type=4&dateb=&owner=include&count=40
+BPRE,Bluerock Private Real Estate Fund,2026-09-30,3,4,1.053,5534860,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551047&type=4&dateb=&owner=include&count=40
 KOD,Kodiak Sciences Inc.,2026-09-30,6,2,1.468,941935816,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468748&type=4&dateb=&owner=include&count=40
 ADRX,"ADARx Pharmaceuticals, Inc.",2026-09-30,8,1,1.0,125145772,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001802369&type=4&dateb=&owner=include&count=40
-BPRE,Bluerock Private Real Estate Fund,2026-09-30,3,4,1.053,5534860,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551047&type=4&dateb=&owner=include&count=40
 FUL,FULLER H B CO,2026-09-30,5,2,1.021,499075,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039368&type=4&dateb=&owner=include&count=40
 ANIX,Anixa Biosciences Inc,2026-09-28,3,2,1.033,165167,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000715446&type=4&dateb=&owner=include&count=40
 ETRA,"Electra Therapeutics, Inc.",2026-09-23,4,1,1.0,79999980,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088082&type=4&dateb=&owner=include&count=40
